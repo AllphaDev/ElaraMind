@@ -1,0 +1,14 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1400" fill="#EBDDD0"/>
+  <circle cx="910" cy="230" r="190" fill="#DBC1AB" opacity="0.85"/>
+  <circle cx="250" cy="1180" r="230" fill="#D4B49A" opacity="0.45"/>
+  <rect x="108" y="112" width="984" height="1176" rx="44" fill="#F7EFE7"/>
+  <path d="M334 1008C334 776.027 451.027 588 595.5 588C739.973 588 857 776.027 857 1008V1238H334V1008Z" fill="#3E2F2B"/>
+  <ellipse cx="597" cy="463" rx="195" ry="233" fill="#D7B8A0"/>
+  <path d="M438 513C438 513 480 544 523 544C566 544 594 517 594 517" stroke="#6F4B3B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M608 517C608 517 636 544 679 544C722 544 764 513 764 513" stroke="#6F4B3B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M548 658C578 680 621 680 649 658" stroke="#875F4D" stroke-width="7" stroke-linecap="round"/>
+  <path d="M496 420C521 390 560 378 603 378C645 378 678 390 700 420" stroke="#2C201C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M400 450C400 282.1 484.6 180 600 180C715.4 180 800 282.1 800 450V532C780 414 710 286 600 286C490 286 420 414 400 532V450Z" fill="#261B17"/>
+  <path d="M108 1211C312 1078 912 1076 1092 1211V1288H108V1211Z" fill="#EFE2D6"/>
+</svg>
